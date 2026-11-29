@@ -43,7 +43,7 @@ Compared with the stronger single model (XGBoost), the ensemble lowers RMSE by a
 | `src/lstm_model.py` | LSTM data pipeline, training, evaluation and plots |
 | `src/xgboost_model.py` | Feature engineering, XGBoost training and evaluation |
 | `src/ensemble_model.py` | Loads both trained models, builds the ensemble and compares all three |
-| `ASSIP_*.ipynb`, `Ensemble_LSTM_XGBoost_Model` | The original Colab notebooks, with outputs and plots |
+| `*.ipynb` | The original Colab notebooks, with outputs and plots |
 | `combine.csv` | The IAH rainfall dataset |
 | `lstm_rainfall_model.pth` | Trained LSTM weights |
 | `xgb_rainfall_model.json` | Trained XGBoost model |
