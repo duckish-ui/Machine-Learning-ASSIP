@@ -1,3 +1,2 @@
 # Leave the notebooks out of GitHub language stats; the same code lives in src/*.py
 *.ipynb linguist-detectable=false
-Ensemble_LSTM_XGBoost_Model linguist-detectable=false

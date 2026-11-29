@@ -1,6 +1,6 @@
 """Stacked ensemble: combines the trained LSTM and XGBoost models and compares all three.
 
-Converted from the Colab notebook Ensemble_LSTM_XGBoost_Model.
+Converted from the Colab notebook Ensemble_LSTM_XGBoost_Model.ipynb.
 Each "# %%" marks a notebook cell; VS Code and Jupyter can run them cell by cell.
 """
 
