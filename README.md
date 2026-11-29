@@ -40,20 +40,23 @@ Compared with the stronger single model (XGBoost), the ensemble lowers RMSE by a
 
 | File | What it is |
 |---|---|
-| `ASSIP_LSTM_Model.ipynb` | LSTM data pipeline, training, evaluation and plots |
-| `ASSIP_XGBoost_Model.ipynb` | Feature engineering, XGBoost training and evaluation |
-| `Ensemble_LSTM_XGBoost_Model` | Notebook that loads both trained models, builds the ensemble and compares all three |
+| `src/lstm_model.py` | LSTM data pipeline, training, evaluation and plots |
+| `src/xgboost_model.py` | Feature engineering, XGBoost training and evaluation |
+| `src/ensemble_model.py` | Loads both trained models, builds the ensemble and compares all three |
+| `ASSIP_*.ipynb`, `Ensemble_LSTM_XGBoost_Model` | The original Colab notebooks, with outputs and plots |
 | `combine.csv` | The IAH rainfall dataset |
 | `lstm_rainfall_model.pth` | Trained LSTM weights |
 | `xgb_rainfall_model.json` | Trained XGBoost model |
 
 ## Run it
 
-The notebooks were written for Google Colab and read data from `/content/`.
+```bash
+pip install -r requirements.txt
+```
 
-1. Open a notebook in [Colab](https://colab.research.google.com/) (File → Upload notebook).
-2. Upload `combine.csv` (and the two saved model files for the ensemble notebook).
-3. Run all cells.
+The scripts in `src/` use `# %%` cells, so you can run them cell by cell in VS Code or Jupyter. They read data from `/content/` (the Colab default); change that path to where `combine.csv` lives.
+
+To use Colab instead, upload a notebook and `combine.csv` (plus the two saved model files for the ensemble) and run all cells.
 
 **Stack:** Python, PyTorch, XGBoost, scikit-learn, pandas, NumPy, Matplotlib
 
